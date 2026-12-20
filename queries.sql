@@ -43,3 +43,11 @@ SELECT city, SUM(total_spent) AS total_sales
 FROM customers
 GROUP BY city
 ORDER BY total_sales DESC;
+
+-- More Queries
+SELECT * FROM students WHERE city = 'Chennai' AND marks > 85;
+SELECT city, AVG(marks) AS avg_marks FROM students GROUP BY city;
+SELECT name FROM students ORDER BY marks DESC LIMIT 3;
+SELECT * FROM students WHERE name LIKE 'N%';
+UPDATE students SET marks = 98 WHERE name = 'Nithya';
+DELETE FROM students WHERE marks < 50;
